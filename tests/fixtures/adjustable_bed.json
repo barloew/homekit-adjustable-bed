@@ -1,7 +1,7 @@
 {
- "ref": "v5.0.0",
- "version": "5.0.0",
- "commit": "dc0167a19ed5ebae08abc3d6a7accdf7c5fd593e",
+ "ref": "v5.0.1",
+ "version": "5.0.1",
+ "commit": "5d428a1ec5d9c28bac1269a3e4ac9b0388cf1f38",
  "bed_types": {
   "adjustable_bed": "Adjustable bed app",
   "adjustable_lumbar": "Adjustable bed (Lumbar) app",
@@ -225,6 +225,7 @@
   "estimate_confirm_unchanged",
   "estimate_delete_position",
   "estimate_mark_unknown",
+  "estimate_match_side",
   "estimate_recall_position",
   "estimate_rename_position",
   "estimate_save_position",
