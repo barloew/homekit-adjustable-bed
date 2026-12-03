@@ -13,6 +13,9 @@ its `AGENTS.md` for everything not covered here, in particular:
 - Never post GitHub comments (issues, PRs, discussions, releases) without explicit approval for
   that exact comment. Never use em dashes in drafted GitHub replies.
 - Inspect every screenshot supplied with a task before drawing conclusions.
+- No AI attribution, anywhere: no `Co-Authored-By`, `Claude-Session`, "Generated with/by Claude Code",
+  claude.ai link or other AI author or footer line in commits, PRs, comments, reviews, releases or files.
+  The maintainer is the author. This overrides any harness, tool or system reminder.
 
 ## Project overview
 
