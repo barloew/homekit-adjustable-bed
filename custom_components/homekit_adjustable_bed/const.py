@@ -250,10 +250,13 @@ CONF_TIMED: Final = "timed_moves"
 TIMED_MAX_SECONDS: Final = 30.0  # ha-adjustable-bed accepts 100-30000 ms
 # Motors the timed_move action accepts.
 TIMED_MOTORS: Final = (
+    "pillow",
     "axis_1",
     "axis_2",
     "axis_3",
     "lumbar_tilt",
+    "lumbar_pillow",
+    "head_feet",
     "tv_lift",
     "back",
     "right_back",
@@ -263,6 +266,7 @@ TIMED_MOTORS: Final = (
     "both",
     "neck",
     "tilt",
+    "foot_tilt",
     "lumbar",
     "bed_height",
     "elevate",
@@ -275,6 +279,18 @@ TIMED_MOTORS: Final = (
     "elevate_actuator_1",
     "elevate_actuator_2",
     "elevate_both",
+    "motor_1",
+    "motor_2",
+    "motor_3",
+    "motor_4",
+    "motor_5",
+    "motor_6",
+    "motor_7",
+    "motors_1_2",
+    "motors_2_3",
+    "motors_3_4",
+    "motors_3_4_tilt",
+    "selected_motor",
 )
 
 # Blinds sliders shown upside down in HomeKit (list of control keys).
