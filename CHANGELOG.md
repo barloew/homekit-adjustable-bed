@@ -3,32 +3,31 @@
 ## Unreleased
 - Release workflow: every version tag gets a GitHub release with the notes from this
   changelog (`tools/release_notes.py`).
-- Synced with Adjustable Bed v5.1.0.
-  - New bed types: Active Sleep (Paramount), AI Bed app (Limos, QRRM, HJ001, primary 305 subset),
-    Alya Smart Furnishing app (choose BLE type and motor layout), Amada Smart app, AMINACH Platinum,
-    AR Connect (adjustable bed or headboard), Askona app (Ergomotion beds), Atlas Lift app (Cama
-    Lift), AVEK Ergo System, AW MOTION (SilentNight / HighClare), BERUN app, Calma / 까르마 app,
-    Comfort Bed app (ComfortCareBed), Comfort Smart Bed app (Langjue), Cosyworld Smart Control,
-    Dorsal app / Roomi, Dreamotion Smart (DreamMotion Pro app), Dunlopillo Remote app, Dynasty Base
-    A app, EasyCtrl app, ENSO Sleep Control (Enso 2), ErgoBed Control app, ErgoBQ BED app, ErgoGuest
-    app, ErgoSportive app (selected remote subset), Flexispot app, Flexx Motion, GhostBed app,
-    Hestia Motion app, iFit app (manual selection), Independence app (Customatic Demo), Intellibed
-    Sleep Genius app, Jerome's Adjustable Base app, JobsAI智能助眠床 / Jobs AI app, Jordan's Restful app,
-    JunaSleep app, King Koil (SUTA) app, King Koil Bed app, KONFURT app, Leva Bed Remote (Leva Smart
-    App), Likimio (ABM10), M3 Ambient app, MattressPoint app (BOX2422 / BOX2442), Meisemobell /
-    마이저모벨 app (manual route), Minamoto Bed, MLILY 3.1.1 app, MoodBase app, MotionFlex app (SN300,
-    SN500, HC800), Movita AI-1000 app, MUUEGM (ABF03, ABF07, NUPG400), My Side app, OkimattMotion
-    app, PowersBedding app, Progressive Sleep (Drift A80), Purely Sleep app (NXPS200 / PS200, normal
-    mode), Restonic app (Prime / Lombar / Infinity), Ronco Motion app (ECONOMY / PREMIUM), RÖWA
-    Fernbedienung, Shuda app, Silk & Snow (S&S Base app), Simmons Blue app, Sinca Comfort Bed app,
-    Sleep Assist Pro, Sleeptime Australia app (SmartBed205, 402, 404, 405), Smart Base app (200IV2 /
-    A8RM), Softide app, Sven & Son (Classic, Harmony, Bliss, Platinum), Thrive Sleep app (Cool flow,
-    Level 5, Eco Comfort), TOP CARE app, trueMotion app, Vindö (Carpe Diem Beds), VivaSleep app.
-  - New controls named and grouped: 535 (settings 204, adjustable sections 188, massage 80, lighting
-    30, quick actions 25, climate 9).
-  - Timed adjustments for `pillow`, `lumbar_pillow`, `head_feet`, `foot_tilt`, `motor_1`, `motor_2`,
-    `motor_3`, `motor_4`, `motor_5`, `motor_6`, `motor_7`, `motors_1_2`, `motors_2_3`, `motors_3_4`,
-    `motors_3_4_tilt`, `selected_motor`.
+- Synced with Adjustable Bed v5.2.0.
+  - New bed types: Adjustable bed app (QMS / Tri-mix), Adjustable Lift Bed app, Aeroflex app,
+    Aeroflex Bed app, Aireloom Remote, AMINACH Basic, Aminach Control app, Axis Adjustable Base,
+    BANVILLE SMART CONTROL app, Bedtech Bed Control app, Beyond Sleep app (adjustable base), Beyond
+    Sleep app (Vibra Sonic mattress), Beyosa app, BicoFlex (OKIN smart remote), BLE Adapter
+    (MOTECK), Caresse app (Limoss), CHEERS Smart Butler (芝华仕智能管家) app, cheers_smart_bed, ComfortBase
+    app, DANDY HOME app, DAUPHIN SMART CONTROL app (FJORA), DEWERT smart remote, Dunlopillo app,
+    Duroflex Wave app, Easy Rest app (OKIN), Easy Rest app (Richmat), ELECTROBED app, Emons Motion
+    Bed app, Ergo Wellness app, Flex Remote app, FLEXX LINK, Froli remote app, Gardaflex app,
+    Harlequin adjustable mattress, HILDING ANDERS app, Hugel / Motion Plus, Hästens remote, JD
+    Jingzao app, Jerome's C3 app, Lattoflex app, LP Comfort (Prodigy, Flight and Gen2 beds),
+    LUFFABENZPRO3 app, Luxury 2.0 Remote app, M-Firm 900 app, Mattress1st Remote app, meise.motion
+    app, MLILY app (older), Morpheus Bed app, MOTECK TBA5, MPE Smart Bedding app, NeomotionF app,
+    Nordic-Ergo, OKIN smart remote app (DewertOkin), Ortho Falcon app, Ortho Falcon app (older),
+    Ortho Titan app, Ortho Titan app (older), Posh+ Lavish app, Power Bob Ultra app, reverie_remote,
+    Rize Aviada app, Rize Clarity II app, Rize Contempo III app, Rummel remote, RÖWA remote app,
+    Sealy Smart Life China app, Secret Motion Bed (시크릿 모션베드) app, Sherwood Bedding app, SHUS app
+    (mattress comfort), Smart Life Base, Smart Zone Bed app, Smartrest Motion Bed app, Soflier app,
+    Softide (舒福德) app, Softide BLE H, Softide BLE M, Stareep app, Swissflex, Taly Sleep (Taly,
+    Trimix and Sealy Trial), Tempur China app, Thomas Cole Sleep app, Titan by Enso, TSI RFP app,
+    UMEC BLE Adapter, Vispring Remote, Wellness Retreat, ZERO G app (Remfit), Zinus智能 app, 智眠Luna
+    app.
+  - New controls named and grouped: 391 (settings 154, adjustable sections 107, massage 61, firmness
+    30, quick actions 18, lighting 14, climate 8).
+  - Timed adjustments for `lift`, `stand`, `rotate`, `lumbar_upper`, `lumbar_lower`.
 
 ## 5.0.0
 First public release: one HomeKit accessory per Adjustable Bed device, with exact positions and
