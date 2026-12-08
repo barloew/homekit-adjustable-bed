@@ -68,7 +68,13 @@ checks the integration against the fixture: every entity has a HomeKit type and 
 group, the timed motors match, and the generated documentation is current.
 
 `.github/workflows/sync-adjustable-bed.yml` runs the sync every Monday (and on demand, with an
-optional tag) and opens a pull request with the report when a new release is out.
+optional tag) and opens a pull request with the report when a new release is out. It opens the
+pull request with the `SYNC_PAT` repository secret, a fine-grained personal access token for
+this repository with read and write access to Contents and Pull requests. That makes the
+maintainer the author, so the Validate workflow and CodeRabbit run on it. Without the secret it
+falls back to `GITHUB_TOKEN`: the pull request is then opened by `github-actions[bot]`, no
+checks run on it and CodeRabbit skips it. Renew the token before it expires; an expired token
+makes the Monday run fail.
 
 ## Releases
 
