@@ -43,6 +43,10 @@ jobs:
         if: steps.check.outputs.new == 'true' || inputs.ref != ''
         uses: peter-evans/create-pull-request@v7
         with:
+          # A personal access token makes the maintainer the author, so the Validate workflow
+          # and CodeRabbit run on the pull request. Pull requests opened with the default
+          # GITHUB_TOKEN start no other workflows and CodeRabbit skips them as a bot's.
+          token: ${{ secrets.SYNC_PAT || github.token }}
           branch: sync/adjustable-bed
           commit-message: "feat: Sync with the latest Adjustable Bed release"
           title: "Sync with the latest Adjustable Bed release"
