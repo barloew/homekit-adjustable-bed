@@ -162,13 +162,37 @@ def test_compare_reports_beds_entities_and_renames() -> None:
     assert diff["services_added"] == ["timed_move"]
 
 
-def test_changelog_entry_is_replaced_not_stacked(tmp_path, monkeypatch) -> None:
-    changelog = tmp_path / "CHANGELOG.md"
-    changelog.write_text("# Changelog\n\n## 1.0.0\n- Old.\n")
-    monkeypatch.setattr(sync, "CHANGELOG", changelog)
+@pytest.fixture
+def changelog(tmp_path, monkeypatch):
+    """A changelog with a manual line and a sync entry with details."""
+    path = tmp_path / "CHANGELOG.md"
+    path.write_text("# Changelog\n\n## 1.0.0\n- Old.\n")
+    monkeypatch.setattr(sync, "CHANGELOG", path)
+    sync.update_changelog(["- Manual line.", "- Synced with Adjustable Bed v1."], None)
     sync.update_changelog(["- Synced with Adjustable Bed v1.", "  - New bed types: A."], None)
+    return path
+
+
+def test_changelog_keeps_details_of_earlier_syncs(changelog) -> None:
+    sync.update_changelog(["- Synced with Adjustable Bed v2.", "  - New bed types: B."], None)
+    assert changelog.read_text() == (
+        "# Changelog\n\n## Unreleased\n- Manual line.\n"
+        "- Synced with Adjustable Bed v1.\n  - New bed types: A.\n"
+        "- Synced with Adjustable Bed v2.\n  - New bed types: B.\n\n"
+        "## 1.0.0\n- Old.\n"
+    )
+
+
+def test_changelog_replaces_entries_without_details(changelog) -> None:
     sync.update_changelog(["- Synced with Adjustable Bed v2."], None)
+    sync.update_changelog(["- Synced with Adjustable Bed v3."], None)
+    text = changelog.read_text()
+    assert "New bed types: A." in text
+    assert "v2." not in text and text.count("v3.") == 1
+
+
+def test_changelog_replaces_entry_for_the_same_release(changelog) -> None:
+    sync.update_changelog(["- Synced with Adjustable Bed v1.", "  - New bed types: C."], None)
     text = changelog.read_text()
     assert text.count("Synced with") == 1
-    assert "v2." in text and "New bed types" not in text
-    assert text.index("## Unreleased") < text.index("## 1.0.0")
+    assert "New bed types: C." in text and "New bed types: A." not in text

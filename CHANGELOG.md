@@ -3,6 +3,74 @@
 ## Unreleased
 - Release workflow: every version tag gets a GitHub release with the notes from this
   changelog (`tools/release_notes.py`).
+- Synced with Adjustable Bed v4.3.0.
+  - New bed types: Adjustable Comfort M1X12 app (CB25 / F23 / kneading), AdjustaMattress app (seven
+    product layouts), BedSense app (com.fenmenbielei.bedsense), BF (com.BF app, three motors),
+    Casper Base app (select product), Casper Base remote finder (RCRM handset), Casper Base sleep
+    sensor (HJ- / SXB), Casper Base sleep sensor (RM- / MM), Cherish (com.okin.ore.cherish app),
+    Comfort Enhancements app (choose MC2/MC3/MC4/MC5), Ergo Slim, Ergomotion (app), Ergomotion 4.0
+    app (explicit product), eShine app (E2000 / E3000 / E3100 / E5000), Eshine app (E6000),
+    Glideaway Motion / Montion app (400 / 450 / 500 / 600), GM Control (exact app product), GM
+    Control sleep module (MM), GM Control sleep module (SXB), Good Vibe Sleep app (choose product or
+    sleep sensor), HJBed app (choose the exact product), ISleep (com.kaidi_test4), OKIN SleepEase
+    (DoubleSleep / XiaoBao), Omazz Adjusto III, Q-Plus Adjustable Remote, Reverie Pairlink (R510L /
+    Harmoniq), ROW Control, Serta MP Remote, Sleepy's Elite app (explicit selector), TEMPUR AU,
+    Tempur Curve.
+  - New controls named and grouped: 287 (settings 119, massage 78, lighting 34, adjustable sections
+    32, quick actions 24).
+  - Timed adjustments for `m1x12_part_1`, `m1x12_part_2`, `m1x12_part_4`, `m1x12_part_8`,
+    `m1x12_part_16`, `elevate_actuator_1`, `elevate_actuator_2`, `elevate_both`.
+- Synced with Adjustable Bed v4.4.2.
+  - New bed types: Avocado Eco Base / CoasterSleep / Forty Winks / Milemont / Superior, BedJet
+    PowerLayer adjustable frame, Hush Base app (select product), Hush Base remote finder (RCRM
+    handset), Hush Base sleep sensor (HJ / SXB), Hush Base sleep sensor (RM / MM), MotoMotion app
+    (exact Bluetooth name).
+  - New controls named and grouped: 25 (settings 24, adjustable sections 1).
+- Synced with Adjustable Bed v5.0.0.
+  - New bed types: Adjustable bed app, Aging in Place / Dawn House app, Bedgear app, BetterLiving /
+    BetterLiving2 app, CheersSleep app, Comfort Enhancement 3 / Comfort Plus3 app,
+    ComfortBaseForBluetooth app, ComfyDS app, Dream Sense Bed, Enso Remote, Galaxy Bed Control app,
+    Instant Comfort app, KomfyD app, L2 Motion app, Linx app, Lunio Smart+ app, Luuna + app (Rise,
+    Rise Pro, Rise Pro Light), M Line app, Majestic Home app, MLILY Control app, MLILY Remote app,
+    N32 Motion Bed app, Nerum app, Okimiki app, OKIN Motion Bed app, OKIN Smart Sleep app,
+    OkinComfortBed II app, OkinComfortBed II N app, OrmatekTechnoSmart app, Paramount Bed Operation
+    (ベッド操作), Personal Comfort app, Power Bob Base app, Relax Motion app, Resident Adjustable Base
+    app, Richmat app, Richmat app sleep sensor, Rize Beds app, Rize Home app, Rize Remedy II app,
+    Saatva app, Sealy Posturematic, SILVERmotion Android (LOGICDATA), Sleep Assist, SleepEvolution
+    app, Smart Comfort app, Smart Comfort by SYNARGY app, SmartBed app (Okin receivers, Amada beds),
+    Snore Monitor app, Somos / SomosBeds app, SonicSleep / 소닉슬립 app, Super Colchones app (AFEG302,
+    AFEG350), Superior sleep app (SS350 / SS650), Symphony Sleep app, Symphony Sleep Sense app,
+    Ultramatic Smart Bed app, W.Silver / AMERICANSTAR / Bailey / TX sleep receiver, W.Silver
+    Products app (older version), アシステック / ASSISTEC / Yamada app.
+  - New controls named and grouped: 688 (adjustable sections 350, settings 185, massage 78, lighting
+    36, quick actions 25, climate 8, firmness 6).
+  - Timed adjustments for `axis_1`, `axis_2`, `axis_3`, `lumbar_tilt`, `both`, `neck`, `elevate`.
+- Synced with Adjustable Bed v5.1.0.
+  - New bed types: Active Sleep (Paramount), AI Bed app (Limos, QRRM, HJ001, primary 305 subset),
+    Alya Smart Furnishing app (choose BLE type and motor layout), Amada Smart app, AMINACH Platinum,
+    AR Connect (adjustable bed or headboard), Askona app (Ergomotion beds), Atlas Lift app (Cama
+    Lift), AVEK Ergo System, AW MOTION (SilentNight / HighClare), BERUN app, Calma / 까르마 app,
+    Comfort Bed app (ComfortCareBed), Comfort Smart Bed app (Langjue), Cosyworld Smart Control,
+    Dorsal app / Roomi, Dreamotion Smart (DreamMotion Pro app), Dunlopillo Remote app, Dynasty Base
+    A app, EasyCtrl app, ENSO Sleep Control (Enso 2), ErgoBed Control app, ErgoBQ BED app, ErgoGuest
+    app, ErgoSportive app (selected remote subset), Flexispot app, Flexx Motion, GhostBed app,
+    Hestia Motion app, iFit app (manual selection), Independence app (Customatic Demo), Intellibed
+    Sleep Genius app, Jerome's Adjustable Base app, JobsAI智能助眠床 / Jobs AI app, Jordan's Restful app,
+    JunaSleep app, King Koil (SUTA) app, King Koil Bed app, KONFURT app, Leva Bed Remote (Leva Smart
+    App), Likimio (ABM10), M3 Ambient app, MattressPoint app (BOX2422 / BOX2442), Meisemobell /
+    마이저모벨 app (manual route), Minamoto Bed, MLILY 3.1.1 app, MoodBase app, MotionFlex app (SN300,
+    SN500, HC800), Movita AI-1000 app, MUUEGM (ABF03, ABF07, NUPG400), My Side app, OkimattMotion
+    app, PowersBedding app, Progressive Sleep (Drift A80), Purely Sleep app (NXPS200 / PS200, normal
+    mode), Restonic app (Prime / Lombar / Infinity), Ronco Motion app (ECONOMY / PREMIUM), RÖWA
+    Fernbedienung, Shuda app, Silk & Snow (S&S Base app), Simmons Blue app, Sinca Comfort Bed app,
+    Sleep Assist Pro, Sleeptime Australia app (SmartBed205, 402, 404, 405), Smart Base app (200IV2 /
+    A8RM), Softide app, Sven & Son (Classic, Harmony, Bliss, Platinum), Thrive Sleep app (Cool flow,
+    Level 5, Eco Comfort), TOP CARE app, trueMotion app, Vindö (Carpe Diem Beds), VivaSleep app.
+  - New controls named and grouped: 535 (settings 204, adjustable sections 188, massage 80, lighting
+    30, quick actions 25, climate 9).
+  - Timed adjustments for `pillow`, `lumbar_pillow`, `head_feet`, `foot_tilt`, `motor_1`, `motor_2`,
+    `motor_3`, `motor_4`, `motor_5`, `motor_6`, `motor_7`, `motors_1_2`, `motors_2_3`, `motors_3_4`,
+    `motors_3_4_tilt`, `selected_motor`.
 - Synced with Adjustable Bed v5.2.0.
   - New bed types: Adjustable bed app (QMS / Tri-mix), Adjustable Lift Bed app, Aeroflex app,
     Aeroflex Bed app, Aireloom Remote, AMINACH Basic, Aminach Control app, Axis Adjustable Base,

@@ -478,14 +478,21 @@ def update_changelog(entry: list[str], version: str | None) -> None:
             )
         )
     block = "\n".join(lines)
-    # Replace an earlier sync line in the same section instead of stacking them.
-    sync_re = re.compile(r"- Synced with Adjustable Bed v[^\n]*\n(?:  [^\n]*\n)*")
+    # Keep what earlier syncs in the same section added (the release notes need it). Drop only an
+    # earlier entry for this same release and entries without details.
+    this_sync = lines[0].split("\n")[0]
+
+    def keep_details(match: re.Match[str]) -> str:
+        first, _, details = match[0].partition("\n")
+        return match[0] if details and first != this_sync else ""
+
+    sync_re = re.compile(r"^- Synced with Adjustable Bed v[^\n]*\n(?:  [^\n]*\n)*", re.MULTILINE)
     if heading in text:
         start = text.index(heading) + len(heading) + 1
         end = text.find("\n## ", start)
         end = len(text) if end == -1 else end + 1
         section = text[start:end]
-        section = sync_re.sub("", section).rstrip("\n")
+        section = sync_re.sub(keep_details, section).rstrip("\n")
         section = f"{section}\n{block}\n\n" if section.strip() else f"{block}\n\n"
         text = text[:start] + section + text[end:]
     else:

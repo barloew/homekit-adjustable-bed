@@ -61,7 +61,8 @@ What it does:
    by default; probably renamed keys need a migration in `controls.migrate_renamed`.
 4. Regenerates the form and caption names (en, nl), `TIMED_MOTORS` in `const.py`, the fixture,
    [Supported beds](SUPPORTED_BEDS.md), the checked version in the README and a
-   `CHANGELOG.md` entry.
+   `CHANGELOG.md` entry. Entries of earlier syncs with new bed types or controls stay under
+   `## Unreleased` until the release.
 5. Runs ruff, pyright and pytest (`--no-checks` skips them).
 
 The report is printed and saved as `.cache/sync_report.md`. `tests/test_adjustable_bed_sync.py`
