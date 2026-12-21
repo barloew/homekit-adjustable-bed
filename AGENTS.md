@@ -45,6 +45,7 @@ inside Home Assistant). Start with [docs/README.md](docs/README.md) and
 
 ```sh
 uv sync --extra dev
+uv run --no-sync python tools/pin_ha_requirements.py
 uvx ruff@0.15.16 check custom_components tests tools
 uvx ruff@0.15.16 format --check custom_components tests tools
 uvx pyright@1.1.411 --pythonpath .venv/bin/python custom_components tests

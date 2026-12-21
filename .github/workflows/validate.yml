@@ -48,6 +48,8 @@ jobs:
           python-version: "3.14"
       - name: Install dependencies
         run: uv sync --extra dev
+      - name: Use the package versions that Home Assistant pins
+        run: uv run --no-sync python tools/pin_ha_requirements.py
       - name: Pyright
         run: uvx pyright@1.1.411 --pythonpath .venv/bin/python custom_components tests
 
@@ -60,5 +62,7 @@ jobs:
           python-version: "3.14"
       - name: Install dependencies
         run: uv sync --extra dev
+      - name: Use the package versions that Home Assistant pins
+        run: uv run --no-sync python tools/pin_ha_requirements.py
       - name: Run tests
         run: uv run --no-sync pytest -q -n auto
