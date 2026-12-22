@@ -96,6 +96,7 @@
   - New controls named and grouped: 391 (settings 154, adjustable sections 107, massage 61, firmness
     30, quick actions 18, lighting 14, climate 8).
   - Timed adjustments for `lift`, `stand`, `rotate`, `lumbar_upper`, `lumbar_lower`.
+- Synced with Adjustable Bed v5.2.1.
 
 ## 5.0.0
 First public release: one HomeKit accessory per Adjustable Bed device, with exact positions and

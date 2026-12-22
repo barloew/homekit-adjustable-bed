@@ -1,7 +1,7 @@
 {
- "ref": "v5.2.0",
- "version": "5.2.0",
- "commit": "7abe1243a40ac9f7a0b0f6069d4dc09ba2a07cfc",
+ "ref": "v5.2.1",
+ "version": "5.2.1",
+ "commit": "860f6953fe4c7c5f1c5a89ee09c87699f7f517dc",
  "bed_types": {
   "active_sleep": "Active Sleep (Paramount)",
   "adjustable_bed": "Adjustable bed app",
